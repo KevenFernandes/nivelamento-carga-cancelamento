@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "POST",
+    "urlPath": "/cancellation-email"
+  },
+  "response": {
+    "status": 202,
+    "fixedDelayMilliseconds": 50,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "status": "queued",
+      "message": "E-mail aceito para processamento"
+    }
+  }
+}

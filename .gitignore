@@ -1,0 +1,25 @@
+# Dependências do Composer
+/vendor/
+
+# Variáveis de ambiente e segredos locais
+.env
+.env.*
+!.env.example
+
+# Logs e arquivos temporários
+*.log
+/storage/logs/*
+/tmp/
+
+# Cache de ferramentas de desenvolvimento e testes
+.phpunit.result.cache
+.php-cs-fixer.cache
+.phpstan/
+
+# Editores e sistema operacional
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+# Controle de versão e documentação
+.git
+.gitignore
+README.md
+docs/
+
+# Dependências e segredos locais (instalados/injetados dentro do contêiner)
+vendor/
+.env
+.env.*
+
+# Arquivos de IDE e SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs e testes locais
+*.log
+.phpunit.result.cache
