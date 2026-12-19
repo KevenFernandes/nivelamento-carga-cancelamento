@@ -15,8 +15,6 @@ Imagine que um show com 30 mil pessoas precisou ser cancelado e todos os comprad
 
 **Como este projeto resolve isso:** aplicando o padrão **Queue-Based Load Leveling** (Nivelamento de Carga Baseado em Fila). A API HTTP recebe o cancelamento, marca o evento no banco, enfileira as 30.000 notificações em lotes no **RabbitMQ** e devolve **`202 Accepted`** imediatamente. Do outro lado, workers isolados consomem a fila em ritmo controlado (`prefetch`), protegendo o serviço de e-mail, garantindo entrega idempotente e tratando falhas automaticamente com **Retry** e **DLQ (Dead Letter Queue)**.
 
-> Fazer o fluxo dessa arquiteura num diagrama(esse pode ser mais simples) - mesma coisa do fluxo de dados
-
 ---
 
 ## Arquitetura do Sistema
